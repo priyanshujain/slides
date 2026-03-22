@@ -24,7 +24,7 @@ Before touching any slides, establish these constraints through conversation wit
 
 Ask: **Who is the audience?**
 
-The audience definition shapes every decision downstream — how technical the language is, whether to use diagrams or prose, how much context to provide, and what to emphasize. A talk for senior engineers looks nothing like a talk for business stakeholders.
+The audience definition shapes every decision downstream: how technical the language is, whether to use diagrams or prose, how much context to provide, and what to emphasize. A talk for senior engineers looks nothing like a talk for business stakeholders.
 
 Get specific:
 - Who are they? (developers, executives, students, general public)
@@ -41,7 +41,7 @@ This directly controls content volume. A 15-minute talk and a 45-minute talk on 
 
 Ask: **What is your presenting style?**
 
-Some speakers use slides as a backdrop — minimal text, the speaker carries the content verbally. Others prefer detailed slides that can stand on their own. This changes how much text goes on each slide.
+Some speakers use slides as a backdrop with minimal text, where the speaker carries the content verbally. Others prefer detailed slides that can stand on their own. This changes how much text goes on each slide.
 
 Clarify:
 - Do you prefer minimal slides where you do most of the talking?
@@ -52,7 +52,7 @@ Clarify:
 
 Ask: **Do you have a visual reference for the design?**
 
-The most effective approach is for the user to provide a reference — their personal website, a brand guide, or a presentation they admire. Extract colors, fonts, and overall aesthetic from the reference.
+The most effective approach is for the user to provide a reference, such as their personal website, a brand guide, or a presentation they admire. Extract colors, fonts, and overall aesthetic from the reference.
 
 If no reference is available, establish upfront:
 - Color palette
@@ -85,10 +85,10 @@ Generating an outline from a vague topic description produces unfocused, generic
 The user does not need to specify slide-by-slide. Instead, they should describe the talk as a narrative flow:
 - What are the main points?
 - How does the information connect?
-- What is the arc — where does it start, build, and land?
+- What is the arc? Where does it start, build, and land?
 
 Example of a good outline input:
-> "I want to talk about three things: first, why agents are different from chatbots — most people in this audience conflate them. Then, how the agent loop actually works — tool use, planning, memory. Finally, what this means for how we build software going forward. I'll do a live demo after the agent loop section."
+> "I want to talk about three things: first, why agents are different from chatbots, because most people in this audience conflate them. Then, how the agent loop actually works: tool use, planning, memory. Finally, what this means for how we build software going forward. I'll do a live demo after the agent loop section."
 
 Example of a bad outline input:
 > "Make me a presentation about AI agents."
@@ -133,7 +133,7 @@ This is where the presentation goes from rough to good. This is the most importa
 
 ### How it works
 
-1. **Divide the deck into logical segments.** A segment is a group of 1-2 slides that cover one idea or sub-topic. Do not review slide-by-slide in isolation — a segment preserves logical context.
+1. **Divide the deck into logical segments.** A segment is a group of 1-2 slides that cover one idea or sub-topic. Do not review slide-by-slide in isolation. A segment preserves logical context.
 
 2. **Present one segment at a time** to the user. Show them what is currently on those slides.
 
@@ -150,10 +150,10 @@ This is where the presentation goes from rough to good. This is the most importa
 
 ### Rules during this phase
 
-- **Do not overcorrect.** If the user says "too much text," reduce the text — do not delete all of it. If they say "add a diagram," add a diagram alongside the content — do not replace everything with a diagram. Make proportional changes.
+- **Do not overcorrect.** If the user says "too much text," reduce the text, not delete all of it. If they say "add a diagram," add a diagram alongside the content, not replace everything with a diagram. Make proportional changes.
 - **Do not touch other segments.** When editing one segment, leave the rest of the deck alone. Style drift across segments is a common failure mode.
 - **Maintain the narrative arc.** Each segment exists within a larger story. Do not optimize a segment in isolation to the point where it no longer connects to what comes before and after it.
-- **Be specific in your questions.** "Does this look good?" is a bad question. "This slide has 6 bullet points about the agent loop — should I convert the loop description into a flow diagram and keep only the summary text?" is a good question.
+- **Be specific in your questions.** "Does this look good?" is a bad question. "This slide has 6 bullet points about the agent loop. Should I convert the loop description into a flow diagram and keep only the summary text?" is a good question.
 
 ---
 
@@ -172,15 +172,15 @@ Present any issues you find and fix them with the user's approval.
 
 ---
 
-## Anti-Patterns — What NOT To Do
+## Anti-Patterns: What NOT To Do
 
 These are common failure modes when AI agents create presentations. Avoid all of them.
 
 ### Generating from a vague prompt
-Never create slides from "make me a presentation about X." Always require a narrative outline from the user. Presentations reflect the speaker's perspective — you cannot invent that.
+Never create slides from "make me a presentation about X." Always require a narrative outline from the user. Presentations reflect the speaker's perspective. You cannot invent that.
 
 ### The overcorrection pendulum
-When the user says "too much text," they mean reduce it — not eliminate it. When they say "add a diagram," they mean alongside the content — not instead of it. Make **proportional** adjustments. If you are unsure of the magnitude, ask.
+When the user says "too much text," they mean reduce it, not eliminate it. When they say "add a diagram," they mean alongside the content, not instead of it. Make **proportional** adjustments. If you are unsure of the magnitude, ask.
 
 ### Designing in the dark
 If the user has not provided a visual reference or design preferences, do not guess. Ask. Do not generate slides with random color schemes, fancy animations, or decorative elements unless specifically requested.
